@@ -414,7 +414,7 @@ export const docTemplates: DocTemplate[] = [
     icon: 'volume',
     topicId: 'noise',
     recipientLabel: 'Кому направляется (участковому, в УК или полицию)',
-    recipientPlaceholder: 'Участковому уполномоченному отдела полиции № __',
+    recipientPlaceholder: 'Начальнику отдела полиции № __ (участковому уполномоченному)',
     recipientPrefix: 'В',
     subject: 'о привлечении к ответственности за нарушение тишины и покоя граждан',
     fields: [
