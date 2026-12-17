@@ -99,7 +99,7 @@ describe('ПравоДом — пользовательские сценарии
 
     await user.click(within(nav).getByRole('button', { name: /Документы/ }));
     expect(screen.getByRole('heading', { name: 'Документы для ЖКХ' })).toBeInTheDocument();
-    expect(screen.getAllByRole('button', { name: /Заполнить/i })).toHaveLength(6);
+    expect(screen.getAllByRole('button', { name: /Заполнить/i })).toHaveLength(13);
 
     await user.click(within(nav).getByRole('button', { name: /Калькулятор/ }));
     await user.click(screen.getByRole('button', { name: 'Взнос на капремонт' }));

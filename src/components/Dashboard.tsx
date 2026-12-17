@@ -92,7 +92,7 @@ export function Dashboard({ onNavigate, onAsk, onOpenTopic, onOpenDocument, temp
           </div>
           <div className="hero-trust">
             <span><Check size={15} /> 11 типовых ситуаций</span>
-            <span><Check size={15} /> 6 шаблонов документов</span>
+            <span><Check size={15} /> 13 шаблонов документов</span>
             <span><Check size={15} /> без регистрации</span>
           </div>
         </div>

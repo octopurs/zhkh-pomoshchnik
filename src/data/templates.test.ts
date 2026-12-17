@@ -5,9 +5,9 @@ import { blocksToText } from '../lib/docxExport';
 import { COMMON_DOC_FIELDS, formatDateRu } from '../lib/docHelpers';
 
 describe('шаблоны документов', () => {
-  it('содержит шесть шаблонов с уникальными идентификаторами', () => {
-    expect(docTemplates).toHaveLength(6);
-    expect(new Set(docTemplates.map((template) => template.id)).size).toBe(6);
+  it('содержит все шаблоны с уникальными идентификаторами', () => {
+    expect(docTemplates).toHaveLength(13);
+    expect(new Set(docTemplates.map((template) => template.id)).size).toBe(13);
   });
 
   it.each(docTemplates.map((template) => [template.id, template] as const))(
