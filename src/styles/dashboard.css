@@ -73,6 +73,7 @@
   border: 1px solid rgba(255, 214, 188, 0.45);
   background: rgba(240, 138, 93, 0.22);
   color: #fff1e8;
+  text-shadow: 0 1px 6px rgba(6, 44, 52, 0.4);
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.11em;
@@ -100,7 +101,10 @@
   letter-spacing: -0.025em;
   font-weight: 700;
   color: #ffffff;
-  text-shadow: 0 2px 18px rgba(8, 52, 60, 0.35);
+  text-shadow:
+    0 1px 2px rgba(6, 44, 52, 0.55),
+    0 2px 14px rgba(6, 44, 52, 0.6),
+    0 4px 28px rgba(6, 44, 52, 0.45);
   overflow-wrap: normal;
   word-break: normal;
   hyphens: none;
@@ -110,7 +114,9 @@
   font-style: normal;
   white-space: nowrap;
   color: #ffe6d3;
-  text-shadow: 0 0 22px rgba(255, 196, 150, 0.6);
+  text-shadow:
+    0 1px 2px rgba(6, 44, 52, 0.5),
+    0 0 22px rgba(255, 196, 150, 0.55);
 }
 
 .hero-copy > h1 + .hero-lead {
@@ -123,6 +129,9 @@
   color: #e2f3f5;
   font-size: 14px;
   line-height: 1.65;
+  text-shadow:
+    0 1px 2px rgba(6, 44, 52, 0.55),
+    0 1px 10px rgba(6, 44, 52, 0.5);
 }
 
 .hero-actions {
@@ -139,6 +148,9 @@
   margin-top: 24px;
   color: #d3ecee;
   font-size: 11px;
+  text-shadow:
+    0 1px 2px rgba(6, 44, 52, 0.5),
+    0 1px 8px rgba(6, 44, 52, 0.45);
 }
 
 .hero-trust span {
