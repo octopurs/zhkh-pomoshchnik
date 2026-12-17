@@ -75,8 +75,15 @@ export function Dashboard({ onNavigate, onAsk, onOpenTopic, onOpenDocument, temp
             <span className="eyebrow-dot" />
             Ваш правовой помощник по ЖКХ
           </span>
-          <h1>
-            Сложные вопросы ЖКХ — <em>понятным языком</em>
+          <h1 aria-label="Сложные вопросы ЖКХ — понятным языком">
+            {"Сложные вопросы ЖКХ — ".split('').map((ch, i) => (
+              <span className="h1-letter" key={`a-${i}`} aria-hidden="true">{ch === ' ' ? '\u00A0' : ch}</span>
+            ))}
+            <em>
+              {"понятным языком".split('').map((ch, i) => (
+                <span className="h1-letter" key={`b-${i}`} aria-hidden="true">{ch === ' ' ? '\u00A0' : ch}</span>
+              ))}
+            </em>
           </h1>
           <p className="hero-lead">
             Опишите ситуацию: подскажем, что делать, на какие нормы ссылаться и как составить обращение. Без юридического тумана и лишних затрат.
