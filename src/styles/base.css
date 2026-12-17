@@ -15,8 +15,8 @@
   --primary: #18594d;
   --primary-dark: #113f36;
   --primary-soft: #e8f3ed;
-  --gold: #e6bd72;
-  --gold-dark: #946b24;
+  --gold: #85ced1;
+  --gold-dark: #1f6f73;
   --danger: #b35331;
   --sidebar-width: 268px;
   --font-display: 'PT Serif', Georgia, 'Times New Roman', serif;
@@ -65,12 +65,12 @@ p {
 }
 
 ::selection {
-  background: #cde5da;
+  background: #d3eef3;
   color: #113f36;
 }
 
 :focus-visible {
-  outline: 2px solid #2f8875;
+  outline: 2px solid #2e9aa0;
   outline-offset: 2px;
 }
 

@@ -493,7 +493,7 @@
   padding: 16px;
   border-radius: 18px;
   border: 1px solid #ecdcbc;
-  background: #fbf4e6;
+  background: #eef9f9;
   color: #5c4a2a;
 }
 
@@ -505,8 +505,8 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  background: #f2e1bf;
-  color: #8d681f;
+  background: #cdebee;
+  color: #1f6f73;
 }
 
 .deadline-card h3 {

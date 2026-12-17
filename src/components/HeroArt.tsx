@@ -66,10 +66,10 @@ export function HeroArt() {
         </g>
 
         <g opacity="0.65">
-          <circle cx="86" cy="78" r="4" fill="#d7b46f" />
+          <circle cx="86" cy="78" r="4" fill="#85ced1" />
           <circle cx="448" cy="246" r="6" fill="#7bb8a7" />
           <circle cx="66" cy="280" r="7" fill="none" stroke="#bfe0d5" strokeOpacity="0.5" />
-          <path d="M430 158h16M438 150v16" stroke="#d7b46f" strokeWidth="2" strokeLinecap="round" />
+          <path d="M430 158h16M438 150v16" stroke="#85ced1" strokeWidth="2" strokeLinecap="round" />
         </g>
       </svg>
 

@@ -120,7 +120,7 @@
 }
 
 .checkbox-card input:focus-visible + .checkbox-visual {
-  outline: 2px solid #2f8875;
+  outline: 2px solid #2e9aa0;
   outline-offset: 2px;
 }
 
@@ -268,7 +268,7 @@
 .result-badge.badge-accent {
   border-color: rgba(236, 197, 123, 0.3);
   background: rgba(236, 197, 123, 0.14);
-  color: #f1d18c;
+  color: #a9e2e5;
 }
 
 .result-breakdown {
@@ -321,7 +321,7 @@
 }
 
 .breakdown-total strong {
-  color: #f1d18c;
+  color: #a9e2e5;
   font-size: 19px;
   line-height: 1.2;
 }
@@ -419,7 +419,7 @@
   padding: 15px;
   border: 1px solid #eddbba;
   border-radius: 18px;
-  background: #fbf4e6;
+  background: #eef9f9;
   color: #5d4a2a;
 }
 
@@ -431,8 +431,8 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  background: #f2e1bf;
-  color: #8d681f;
+  background: #cdebee;
+  color: #1f6f73;
 }
 
 .calc-help-card h3 {
