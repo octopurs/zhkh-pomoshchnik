@@ -245,3 +245,12 @@ p {
     transition-duration: 0.01ms !important;
   }
 }
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .hero-card {
+    background:
+      radial-gradient(560px 360px at 86% 12%, rgba(190, 240, 243, 0.5), transparent 68%),
+      radial-gradient(420px 300px at 8% 92%, rgba(88, 180, 190, 0.42), transparent 70%),
+      linear-gradient(125deg, #0d5f6b 0%, #2b8e99 48%, #7bc8cf 100%);
+  }
+}
