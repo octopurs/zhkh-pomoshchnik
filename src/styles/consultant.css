@@ -63,7 +63,7 @@
 
 .chat-status {
   margin-top: 2px;
-  color: #7c8c85;
+  color: #768c8f;
   font-size: 10.5px;
   white-space: nowrap;
   overflow: hidden;
@@ -83,7 +83,7 @@
   gap: 18px;
   background:
     radial-gradient(600px 300px at 95% 0%, rgba(225, 239, 232, 0.55), transparent 70%),
-    #fbfbf8;
+    #f7fcfb;
   scrollbar-width: thin;
   scrollbar-color: #ccd8d2 transparent;
 }
@@ -258,7 +258,7 @@
   justify-content: center;
   flex-shrink: 0;
   margin-top: 1px;
-  background: #eaf3ee;
+  background: #e3f4f5;
   color: var(--primary);
   font-size: 10.5px;
   font-weight: 800;
@@ -302,7 +302,7 @@
 .norm-details summary span {
   padding: 1px 6px;
   border-radius: 20px;
-  background: #eaf2ed;
+  background: #e3f4f5;
   font-size: 9.5px;
 }
 
@@ -329,7 +329,7 @@
 .norm-row {
   padding: 8px 10px;
   border-radius: 10px;
-  background: #f7f8f4;
+  background: #f4faf9;
 }
 
 .norm-row strong {
@@ -351,7 +351,7 @@
   gap: 7px;
   margin-top: 13px;
   padding-top: 12px;
-  border-top: 1px solid #eef0eb;
+  border-top: 1px solid #e3f4f5;
 }
 
 .doc-checklist {
@@ -388,7 +388,7 @@
   display: block;
   font-size: 12px;
   line-height: 1.4;
-  color: #243d34;
+  color: #1e474a;
 }
 
 .contact-row p {
@@ -442,7 +442,7 @@
 .first-step-card strong {
   display: block;
   font-size: 12.5px;
-  color: #243d34;
+  color: #1e474a;
 }
 
 .first-step-card p {
@@ -492,10 +492,10 @@
   max-height: 120px;
   padding: 10px 13px;
   resize: none;
-  border: 1px solid #d8dfd9;
+  border: 1px solid #d3e3e4;
   border-radius: 14px;
   outline: none;
-  background: #fbfbf8;
+  background: #f7fcfb;
   color: var(--ink);
   font-size: 13px;
   line-height: 1.5;
@@ -577,7 +577,7 @@
 .aside-badge {
   padding: 3px 8px;
   border-radius: 20px;
-  background: #eaf2ed;
+  background: #e3f4f5;
   color: var(--primary);
   font-size: 9.5px;
   font-weight: 700;
@@ -615,7 +615,7 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  background: #ebf3ee;
+  background: #e3f4f5;
   color: var(--primary);
 }
 
@@ -693,7 +693,7 @@
 
 .aside-text {
   margin: 9px 0 12px;
-  color: #61736c;
+  color: #5c7376;
   font-size: 11px;
   line-height: 1.55;
 }

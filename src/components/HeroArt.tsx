@@ -42,13 +42,13 @@ export function HeroArt() {
         <g filter="url(#softShadow)" transform="rotate(-5 205 188)">
           <rect x="112" y="70" width="190" height="252" rx="14" fill="url(#paperGrad)" />
           <rect x="136" y="98" width="72" height="9" rx="4.5" fill="#d3a04a" />
-          <rect x="136" y="124" width="140" height="7" rx="3.5" fill="#9ca9a3" />
-          <rect x="136" y="142" width="120" height="7" rx="3.5" fill="#c2cbc6" />
-          <rect x="136" y="160" width="140" height="7" rx="3.5" fill="#c2cbc6" />
-          <rect x="136" y="188" width="140" height="7" rx="3.5" fill="#9ca9a3" />
-          <rect x="136" y="206" width="102" height="7" rx="3.5" fill="#c2cbc6" />
-          <rect x="136" y="224" width="130" height="7" rx="3.5" fill="#c2cbc6" />
-          <rect x="136" y="242" width="80" height="7" rx="3.5" fill="#c2cbc6" />
+          <rect x="136" y="124" width="140" height="7" rx="3.5" fill="#96aaac" />
+          <rect x="136" y="142" width="120" height="7" rx="3.5" fill="#c0d2d4" />
+          <rect x="136" y="160" width="140" height="7" rx="3.5" fill="#c0d2d4" />
+          <rect x="136" y="188" width="140" height="7" rx="3.5" fill="#96aaac" />
+          <rect x="136" y="206" width="102" height="7" rx="3.5" fill="#c0d2d4" />
+          <rect x="136" y="224" width="130" height="7" rx="3.5" fill="#c0d2d4" />
+          <rect x="136" y="242" width="80" height="7" rx="3.5" fill="#c0d2d4" />
           <rect x="136" y="285" width="78" height="11" rx="5.5" fill="#245a50" />
           <circle cx="268" cy="288" r="20" fill="#e7f3ec" stroke="#2c7566" strokeWidth="2" />
           <path d="M258 288l7 7 13-15" fill="none" stroke="#236456" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />

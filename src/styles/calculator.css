@@ -16,7 +16,7 @@
 .calc-label {
   display: block;
   margin-bottom: 7px;
-  color: #40554d;
+  color: #3a5a5d;
   font-size: 10.5px;
   font-weight: 700;
 }
@@ -36,7 +36,7 @@
   border: none;
   border-radius: 9px;
   background: transparent;
-  color: #61736c;
+  color: #5c7376;
   font-size: 11.5px;
   font-weight: 700;
   transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;

@@ -12,7 +12,7 @@
   font-size: clamp(30px, 3vw, 39px);
   line-height: 1.12;
   letter-spacing: -0.02em;
-  color: #17332b;
+  color: #12393c;
 }
 
 .page-intro p {
@@ -158,7 +158,7 @@
   justify-content: space-between;
   gap: 8px;
   padding-top: 12px;
-  border-top: 1px solid #edf0ea;
+  border-top: 1px solid #e3f4f5;
   color: #7d8d86;
   font-size: 10.5px;
 }
@@ -193,7 +193,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: #ebf3ee;
+  background: #e3f4f5;
   color: var(--primary);
   margin-bottom: 14px;
 }
@@ -258,7 +258,7 @@
   font-size: clamp(29px, 3.2vw, 39px);
   line-height: 1.14;
   letter-spacing: -0.02em;
-  color: #17332b;
+  color: #12393c;
 }
 
 .topic-detail-hero p {
@@ -344,7 +344,7 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  background: #ebf3ee;
+  background: #e3f4f5;
   color: var(--primary);
 }
 
@@ -411,7 +411,7 @@
 
 .plan-step p {
   margin: 0;
-  color: #61736c;
+  color: #5c7376;
   font-size: 12px;
   line-height: 1.65;
 }

@@ -6,7 +6,7 @@
   padding: 12px 14px;
   border: 1px solid #d4e5dc;
   border-radius: 14px;
-  background: #eaf3ee;
+  background: #e3f4f5;
   color: #34584d;
   font-size: 11.5px;
   line-height: 1.55;
@@ -107,8 +107,8 @@
   justify-content: space-between;
   gap: 8px;
   padding-top: 12px;
-  border-top: 1px solid #eef0eb;
-  color: #82918a;
+  border-top: 1px solid #e3f4f5;
+  color: #7c9295;
   font-size: 10.5px;
 }
 
@@ -134,7 +134,7 @@
   font-size: clamp(26px, 2.7vw, 34px);
   line-height: 1.15;
   letter-spacing: -0.02em;
-  color: #17332b;
+  color: #12393c;
 }
 
 .editor-heading p {
@@ -190,7 +190,7 @@
   flex: 1;
   height: 6px;
   border-radius: 20px;
-  background: #edf0ea;
+  background: #e3f4f5;
   overflow: hidden;
 }
 
@@ -221,7 +221,7 @@
 }
 
 .form-field label {
-  color: #40554d;
+  color: #3a5a5d;
   font-size: 10.5px;
   font-weight: 700;
   line-height: 1.35;
@@ -232,7 +232,7 @@
 .form-field textarea {
   width: 100%;
   padding: 8px 10px;
-  border: 1px solid #d8dfd9;
+  border: 1px solid #d3e3e4;
   border-radius: 10px;
   outline: none;
   background: #fcfcfa;
