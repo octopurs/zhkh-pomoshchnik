@@ -128,13 +128,24 @@ p {
 }
 
 .btn-ghost-light {
-  background: rgba(255, 255, 255, 0.09);
-  border-color: rgba(255, 255, 255, 0.22);
-  color: #fffdf6;
+  background: rgba(3, 34, 41, 0.34);
+  border-color: rgba(255, 255, 255, 0.72);
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  font-weight: 600;
 }
 
 .btn-ghost-light:hover {
-  background: rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.94);
+  border-color: #ffffff;
+  color: #0c4a52;
+}
+
+.btn-ghost-light:focus-visible {
+  outline: 2px solid #eafbfc;
+  outline-offset: 2px;
 }
 
 .btn-large {
