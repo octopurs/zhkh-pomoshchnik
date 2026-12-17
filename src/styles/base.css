@@ -1,11 +1,11 @@
 :root {
   font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
   color: #14282b;
-  background-color: #f1f7f6;
+  background-color: #dcf0f1;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  --bg: #f1f7f6;
+  --bg: #dcf0f1;
   --surface: #ffffff;
   --ink: #14282b;
   --muted: #5f7477;

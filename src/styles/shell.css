@@ -227,8 +227,9 @@
   display: flex;
   flex-direction: column;
   background:
-    radial-gradient(850px 500px at 90% -10%, rgba(212, 229, 220, 0.8), transparent 60%),
-    linear-gradient(180deg, #f6f5f0 0%, #f2f2ed 100%);
+    radial-gradient(900px 540px at 90% -10%, rgba(160, 221, 226, 0.8), transparent 62%),
+    radial-gradient(760px 480px at 4% 100%, rgba(126, 205, 213, 0.42), transparent 64%),
+    linear-gradient(180deg, #e6f5f6 0%, #d5ecee 100%);
 }
 
 .topbar {
@@ -241,8 +242,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  background: rgba(246, 245, 240, 0.86);
-  border-bottom: 1px solid rgba(23, 49, 42, 0.07);
+  background: rgba(228, 244, 246, 0.86);
+  border-bottom: 1px solid rgba(18, 68, 74, 0.1);
   backdrop-filter: blur(14px);
 }
 
